@@ -62,7 +62,7 @@ const validateGetBySequence = [
     .escape(),
     
   (req, res, next) => runValidation(req, res, next)]
- ];
+;
 
 // Validation rules for updating entry status (if ever allowed)
 const validateUpdateEntry = [
@@ -78,7 +78,7 @@ const validateUpdateEntry = [
     .withMessage('Status must be either active or archived'),
     
   (req, res, next) => runValidation(req, res, next)]
-];
+;
 
 // Joi-based validation for complex scenarios
 const validateWithJoi = (schema) => (req, res, next) => {
