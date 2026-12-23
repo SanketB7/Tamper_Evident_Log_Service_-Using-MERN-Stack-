@@ -11,7 +11,8 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "axios": "^1.7.2",
-    "react-scripts": "5.0.1"
+    "react-scripts": "5.0.1",
+    "bootstrap": "^5.3.3"
   },
   "browserslist": {
     "production": [
@@ -24,5 +25,6 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  }
+  },
+  "proxy": "http://localhost:5000"
 }
